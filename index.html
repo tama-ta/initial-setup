@@ -200,7 +200,7 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:v
         <tr>
           <td><small>着信音・通知音</small><b>0</b></td>
           <td><small>アラーム音量</small><b>0 を試行</b></td>
-          <td><small>NFC</small><b>オフを試行</b></td>
+          <td><small>NFC</small><b>オンを試行</b></td>
         </tr>
         <tr>
           <td colspan="2"><small>追加アプリ</small><b>Googleレンズ / QRコード読み取りアプリをインストール</b></td>
@@ -208,7 +208,7 @@ footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);color:v
         </tr>
       </table>
       </div>
-      <p class="note">設定はあとから端末の設定アプリで変更できます。NFC をオフにすると、おサイフケータイ・モバイル Suica・タッチ決済は使えません。NFC のオフは Android に正式な方法がないため、機種によっては実行できず、結果画面に「要確認」と出ます。緊急速報メールの設定と画面の自動回転は変更しません。</p>
+      <p class="note">設定はあとから端末の設定アプリで変更できます。NFC はオンにします（おサイフケータイ・モバイル Suica・タッチ決済などに使えます）。NFC のオンは Android に正式な方法がないため、機種によっては切り替えられず、結果画面に「要確認」と出ます。緊急速報メールの設定と画面の自動回転は変更しません。</p>
       <p class="note">追加アプリは、セットアップ用アプリ（初期設定ヘルパー）が端末を管理している間にインストールします。管理を解除したあとではインストールできないため、解除の前に完了を確認します。すでに入っているアプリが同梱版と同じか新しい場合は、そのまま使います。</p>
     </section>
 
@@ -270,6 +270,15 @@ const APK_BASE_URL = "https://tama-ta.github.io/initial-setup";
 
 /* RELEASES:BEGIN — tools/build_site.py が site/releases.json から書き込む */
 const RELEASES = [
+  {
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "file": "helper-1.0.1.apk",
+    "size": 10273794,
+    "sha256": "1a2ac58d5dd6207803577c99f0d5677366614f4da46631f23e9e7d39e56eadaf",
+    "package_checksum": "GirFjV3WIHgDV3yZ8NVnc2ZhT02kZjHyPp59OeVura8",
+    "signature_checksum": "g30-6GP5q0Ll1f6407LRReXa3hb7pWnCrP44c7jPMgU"
+  },
   {
     "version": "1.0.0",
     "date": "2026-12-16",

@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.0.1",
+    "date": "2026-12-16",
+    "file": "helper-1.0.1.apk",
+    "size": 10273794,
+    "sha256": "1a2ac58d5dd6207803577c99f0d5677366614f4da46631f23e9e7d39e56eadaf",
+    "package_checksum": "GirFjV3WIHgDV3yZ8NVnc2ZhT02kZjHyPp59OeVura8",
+    "signature_checksum": "g30-6GP5q0Ll1f6407LRReXa3hb7pWnCrP44c7jPMgU"
+  },
+  {
     "version": "1.0.0",
     "date": "2026-12-16",
     "file": "helper-1.0.0.apk",
